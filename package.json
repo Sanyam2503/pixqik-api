@@ -1,0 +1,15 @@
+{
+  "name": "pixqik-api",
+  "version": "1.0.0",
+  "description": "Pixqik serverless image processing API",
+  "private": true,
+  "engines": {
+    "node": ">=18.x"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0",
+    "heic-convert": "^2.1.0",
+    "sharp": "^0.33.4",
+    "vercel": "^54.9.1"
+  }
+}
